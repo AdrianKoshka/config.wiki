@@ -33,8 +33,8 @@ WantedBy=alc.target
 # This unit expects a config file, and SSL certificates generated, and
 # fingerprints put in ~/.barrier/SSL/Barrier.pem, and
 # ~/.barrier/SSL/Fingerprnits/Local.txt
-# In it's default state, barriers only has access to localhost,
-# so ::1/128 and 127.0.0.1/8
+# In it's default state, this unit only has access
+# to localhost, so ::1/128 and 127.0.0.1/8
 $ systemctl --user start barriers@<ip>.service
 # Where <ip> is an IPv4 or IPv6 address
 # e.g.
