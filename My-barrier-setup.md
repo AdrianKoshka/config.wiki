@@ -12,6 +12,8 @@ Description=Barrier keyboard & mouse sharing software (Server)
 After=network.target
 
 [Service]
+IPAddressDeny=any
+IPAddressAllow=localhost
 PassEnvironment=DISPLAY
 ExecStart=%h/.local/bin/barriers --address %i --enable-crypto --no-restart --no-daemon --config %h/.config/barrier/desktops.config
 Type=simple
